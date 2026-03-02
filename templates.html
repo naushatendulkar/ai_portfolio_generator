@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Choose Template — AI Portfolio Generator</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700&family=Outfit:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-dot" id="cursorDot"></div>
+
+  <header class="navbar">
+    <a href="index.html" class="logo">
+      <span class="logo-icon">◇</span>
+      <span class="logo-text">Portfolio AI</span>
+    </a>
+    <nav class="nav-links">
+      <a href="index.html">Back to Home</a>
+      <div class="user-pill" id="userPill">
+        <span class="user-pill-initial" id="userInitial">?</span>
+        <span class="user-pill-name" id="userName">Account</span>
+      </div>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <div class="mobile-nav" id="mobileNav" aria-hidden="true">
+      <a href="index.html">Back to Home</a>
+      <div class="user-pill user-pill-mobile" id="userPillMobile">
+        <span class="user-pill-initial" id="userInitialMobile">?</span>
+        <span class="user-pill-name" id="userNameMobile">Account</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-templates">
+    <div class="page-templates-bg">
+      <div class="gradient-orb orb-1"></div>
+      <div class="gradient-orb orb-2"></div>
+    </div>
+    <div class="container page-templates-inner">
+      <h1 class="page-templates-title">Choose a template</h1>
+      <p class="page-templates-subtitle">Pick a design that fits your style. You can change it later.</p>
+      <div class="template-grid" id="templateGrid">
+        <article class="template-card glass-card" data-template-id="modern" data-template-name="Modern SaaS">
+          <div class="template-preview template-preview-modern">
+            <span class="template-preview-icon">{ }</span>
+          </div>
+          <div class="template-card-body">
+            <h2 class="template-card-title">Modern SaaS</h2>
+            <p class="template-card-desc">Clean SaaS-style layout with soft gradients and clear sections.</p>
+            <button type="button" class="btn btn-primary btn-block btn-select">Select</button>
+          </div>
+        </article>
+        <article class="template-card glass-card" data-template-id="minimal" data-template-name="Minimal Clean">
+          <div class="template-preview template-preview-minimal">
+            <span class="template-preview-icon">▢</span>
+          </div>
+          <div class="template-card-body">
+            <h2 class="template-card-title">Minimal Clean</h2>
+            <p class="template-card-desc">Minimal portfolio with plenty of whitespace and simple typography.</p>
+            <button type="button" class="btn btn-primary btn-block btn-select">Select</button>
+          </div>
+        </article>
+        <article class="template-card glass-card" data-template-id="developer" data-template-name="Developer Dark">
+          <div class="template-preview template-preview-developer">
+            <span class="template-preview-icon">◈</span>
+          </div>
+          <div class="template-card-body">
+            <h2 class="template-card-title">Developer Dark</h2>
+            <p class="template-card-desc">Dark theme with code-style accents and dev focus.</p>
+            <button type="button" class="btn btn-primary btn-block btn-select">Select</button>
+          </div>
+        </article>
+        <article class="template-card glass-card" data-template-id="creative" data-template-name="Creative Gradient">
+          <div class="template-preview template-preview-creative">
+            <span class="template-preview-icon">◆</span>
+          </div>
+          <div class="template-card-body">
+            <h2 class="template-card-title">Creative Gradient</h2>
+            <p class="template-card-desc">Bold gradients and creative visual style.</p>
+            <button type="button" class="btn btn-primary btn-block btn-select">Select</button>
+          </div>
+        </article>
+        <article class="template-card glass-card" data-template-id="glassmorphism" data-template-name="Glassmorphism">
+          <div class="template-preview template-preview-glassmorphism">
+            <span class="template-preview-icon">◇</span>
+          </div>
+          <div class="template-card-body">
+            <h2 class="template-card-title">Glassmorphism</h2>
+            <p class="template-card-desc">Futuristic glass effect with backdrop blur and sleek typography.</p>
+            <button type="button" class="btn btn-primary btn-block btn-select">Select</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <script src="js/app.js"></script>
+  <script src="js/templates.js"></script>
+</body>
+</html>

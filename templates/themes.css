@@ -1,0 +1,198 @@
+/**
+ * Template-specific themes for portfolio preview and published pages.
+ * Each template: distinct outline (card border), font, and design tweaks.
+ */
+
+/* ===== Outline / border colour per template (card) ===== */
+.preview-portfolio.glass-card:has(.template-modern) {
+  border: 2px solid #06b6d4;
+  box-shadow: 0 8px 32px rgba(6, 182, 212, 0.15);
+}
+
+.preview-portfolio.glass-card:has(.template-minimal) {
+  border: 2px solid #94a3b8;
+  box-shadow: 0 8px 32px rgba(148, 163, 184, 0.12);
+}
+
+.preview-portfolio.glass-card:has(.template-developer) {
+  border: 2px solid #38bdf8;
+  box-shadow: 0 8px 32px rgba(56, 189, 248, 0.15);
+}
+
+.preview-portfolio.glass-card:has(.template-creative) {
+  border: 2px solid #a78bfa;
+  box-shadow: 0 8px 32px rgba(167, 139, 250, 0.2);
+}
+
+.preview-portfolio.glass-card:has(.template-glassmorphism) {
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(12px);
+}
+
+/* ===== Font and design: Modern SaaS ===== */
+.template-modern {
+  font-family: 'Outfit', 'Space Grotesk', system-ui, sans-serif;
+}
+.template-modern .preview-name,
+.template-modern .preview-section-title {
+  font-family: 'Outfit', system-ui, sans-serif;
+}
+.template-modern .preview-hero-modern,
+.preview-hero-modern {
+  background: linear-gradient(135deg, #0e7490 0%, #06b6d4 40%, #22d3ee 100%);
+}
+.template-modern .preview-section-title {
+  color: #06b6d4;
+  padding-left: 0.75rem;
+  border-left: 3px solid #06b6d4;
+  margin-bottom: 0.5rem;
+}
+.template-modern .preview-section {
+  margin-bottom: 1.5rem;
+}
+.template-modern .editable:focus { outline: 2px solid #06b6d4; outline-offset: 2px; }
+
+/* ===== Font and design: Minimal Clean ===== */
+.template-minimal {
+  font-family: 'Inter', system-ui, sans-serif;
+}
+.template-minimal .preview-name,
+.template-minimal .preview-section-title,
+.template-minimal .preview-role,
+.template-minimal .preview-bio {
+  font-family: 'Inter', system-ui, sans-serif;
+}
+.template-minimal .preview-hero-minimal,
+.preview-hero-minimal {
+  background: linear-gradient(135deg, #334155 0%, #64748b 100%);
+}
+.template-minimal .preview-body {
+  background: rgba(255, 255, 255, 0.02);
+  padding: 2.5rem 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+.template-minimal .preview-section {
+  border-bottom: 1px solid rgba(148, 163, 184, 0.2);
+  padding-bottom: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+.template-minimal .preview-section:last-of-type {
+  border-bottom: none;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+.template-minimal .preview-section-title { color: #94a3b8; }
+.template-minimal .preview-bio,
+.template-minimal .preview-skills-explanation {
+  color: rgba(241, 245, 249, 0.85);
+}
+.template-minimal .editable:focus { outline: 2px solid #94a3b8; outline-offset: 2px; }
+
+/* ===== Font and design: Developer Dark ===== */
+.template-developer .preview-name,
+.template-developer .preview-section-title {
+  font-family: 'JetBrains Mono', 'Fira Code', monospace;
+}
+.template-developer .preview-bio,
+.template-developer .preview-role,
+.template-developer .preview-skills-explanation,
+.template-developer .preview-bio p,
+.template-developer .preview-project {
+  font-family: 'Inter', system-ui, sans-serif;
+}
+.template-developer .preview-hero-developer,
+.preview-hero-developer {
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 60%, #334155 100%);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+.template-developer .preview-section-title { color: #38bdf8; }
+.template-developer .preview-body {
+  border-left: 3px solid #38bdf8;
+  margin-left: 0.5rem;
+  padding-left: 1.5rem;
+}
+.template-developer .preview-section {
+  margin-bottom: 1.25rem;
+}
+.template-developer .preview-section-title {
+  padding-bottom: 0.25rem;
+  border-bottom: 1px solid rgba(56, 189, 248, 0.25);
+  margin-bottom: 0.5rem;
+}
+.template-developer .editable:focus { outline: 2px solid #38bdf8; outline-offset: 2px; }
+
+/* ===== Font and design: Creative Gradient ===== */
+.template-creative {
+  font-family: 'Poppins', system-ui, sans-serif;
+}
+.template-creative .preview-name,
+.template-creative .preview-section-title,
+.template-creative .preview-role,
+.template-creative .preview-bio {
+  font-family: 'Poppins', system-ui, sans-serif;
+}
+.template-creative .preview-hero-creative,
+.preview-hero-creative {
+  background: linear-gradient(135deg, #6d28d9 0%, #a78bfa 50%, #c4b5fd 100%);
+  box-shadow: 0 4px 24px rgba(109, 40, 217, 0.3);
+}
+.template-creative .preview-section-title { color: #a78bfa; }
+.preview-portfolio.glass-card:has(.template-creative) {
+  border-radius: 1.25rem;
+}
+.template-creative .preview-name {
+  font-size: clamp(1.9rem, 4.5vw, 2.5rem);
+}
+.template-creative .preview-role {
+  font-size: 1.05rem;
+}
+.template-creative .preview-section {
+  margin-bottom: 1.75rem;
+}
+.template-creative .preview-section-title {
+  margin-bottom: 0.75rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 2px solid rgba(167, 139, 250, 0.35);
+}
+.template-creative .editable:focus { outline: 2px solid #a78bfa; outline-offset: 2px; }
+
+/* ===== Font and design: Glassmorphism / Futuristic ===== */
+.template-glassmorphism {
+  font-family: 'Orbitron', 'Rajdhani', system-ui, sans-serif;
+}
+.template-glassmorphism .preview-name,
+.template-glassmorphism .preview-section-title {
+  font-family: 'Orbitron', system-ui, sans-serif;
+  letter-spacing: 0.05em;
+}
+.template-glassmorphism .preview-hero-glassmorphism,
+.preview-hero-glassmorphism {
+  background: linear-gradient(135deg, rgba(15, 23, 42, 0.9) 0%, rgba(30, 41, 59, 0.85) 50%, rgba(51, 65, 85, 0.8) 100%);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+.template-glassmorphism .preview-section-title { color: #e2e8f0; }
+.template-glassmorphism .preview-body {
+  background: rgba(255, 255, 255, 0.03);
+  padding: 2rem 2rem;
+}
+.template-glassmorphism .preview-section {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  padding-bottom: 1.25rem;
+  margin-bottom: 1.25rem;
+}
+.template-glassmorphism .preview-section:last-of-type {
+  border-bottom: none;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+.template-glassmorphism .preview-section-title {
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+}
+.template-glassmorphism .editable:focus { outline: 2px solid rgba(255, 255, 255, 0.4); outline-offset: 2px; }

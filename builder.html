@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Build Your Portfolio — AI Portfolio Generator</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-dot" id="cursorDot"></div>
+
+  <header class="navbar">
+    <a href="index.html" class="logo">
+      <span class="logo-icon">◇</span>
+      <span class="logo-text">Portfolio AI</span>
+    </a>
+    <nav class="nav-links">
+      <a href="templates.html">Change template</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <div class="mobile-nav" id="mobileNav" aria-hidden="true">
+      <a href="templates.html">Change template</a>
+    </div>
+  </header>
+
+  <main class="page-builder">
+    <div class="page-builder-bg">
+      <div class="gradient-orb orb-1"></div>
+      <div class="gradient-orb orb-2"></div>
+    </div>
+    <div class="container page-builder-inner">
+      <div class="builder-progress" role="progressbar" aria-valuenow="1" aria-valuemin="1" aria-valuemax="6">
+        <div class="builder-progress-track">
+          <div class="builder-progress-fill" id="progressFill"></div>
+        </div>
+        <div class="builder-steps">
+          <span class="builder-step active" data-step="1">1</span>
+          <span class="builder-step" data-step="2">2</span>
+          <span class="builder-step" data-step="3">3</span>
+          <span class="builder-step" data-step="4">4</span>
+          <span class="builder-step" data-step="5">5</span>
+          <span class="builder-step" data-step="6">6</span>
+        </div>
+      </div>
+
+      <div class="builder-card glass-card">
+        <div class="builder-panel active" id="panel-1" data-step="1">
+          <h2 class="builder-panel-title">About you</h2>
+          <p class="builder-panel-subtitle">Let’s start with the basics</p>
+          <div class="builder-form">
+            <label class="input-label" for="fullName">Full Name</label>
+            <input type="text" id="fullName" class="input-field" placeholder="Jane Doe" required />
+            <label class="input-label" for="role">Role / Title</label>
+            <input type="text" id="role" class="input-field" placeholder="Frontend Developer • CS Student" />
+          </div>
+        </div>
+        <div class="builder-panel" id="panel-2" data-step="2">
+          <h2 class="builder-panel-title">Short bio</h2>
+          <p class="builder-panel-subtitle">A few lines about you</p>
+          <div class="builder-form">
+            <label class="input-label" for="bio">Bio</label>
+            <textarea id="bio" class="input-field input-textarea" rows="4" placeholder="I'm a developer and student who loves building clean, user-friendly apps..."></textarea>
+          </div>
+        </div>
+        <div class="builder-panel" id="panel-3" data-step="3">
+          <h2 class="builder-panel-title">Skills</h2>
+          <p class="builder-panel-subtitle">Comma-separated</p>
+          <div class="builder-form">
+            <label class="input-label" for="skills">Skills</label>
+            <input type="text" id="skills" class="input-field" placeholder="React, Node.js, Python, Figma" />
+          </div>
+        </div>
+        <div class="builder-panel" id="panel-4" data-step="4">
+          <h2 class="builder-panel-title">Projects</h2>
+          <p class="builder-panel-subtitle">One per line: Title – Description</p>
+          <div class="builder-form">
+            <label class="input-label" for="projects">Projects</label>
+            <textarea id="projects" class="input-field input-textarea" rows="5" placeholder="Portfolio AI – AI-powered portfolio generator for students&#10;Task App – React todo app with local storage"></textarea>
+          </div>
+        </div>
+        <div class="builder-panel" id="panel-5" data-step="5">
+          <h2 class="builder-panel-title">Education</h2>
+          <p class="builder-panel-subtitle">Degree and institution</p>
+          <div class="builder-form">
+            <label class="input-label" for="education">Education</label>
+            <input type="text" id="education" class="input-field" placeholder="B.S. Computer Science, University of X" />
+          </div>
+        </div>
+        <div class="builder-panel" id="panel-6" data-step="6">
+          <h2 class="builder-panel-title">Links</h2>
+          <p class="builder-panel-subtitle">GitHub and LinkedIn</p>
+          <div class="builder-form">
+            <label class="input-label" for="github">GitHub</label>
+            <input type="url" id="github" class="input-field" placeholder="https://github.com/username" />
+            <label class="input-label" for="linkedin">LinkedIn</label>
+            <input type="url" id="linkedin" class="input-field" placeholder="https://linkedin.com/in/username" />
+          </div>
+        </div>
+
+        <div class="builder-ai-message" id="builderAIMessage" role="alert" aria-live="polite" hidden></div>
+        <div class="builder-actions">
+          <button type="button" class="btn btn-ghost" id="btnPrev" disabled>Back</button>
+          <button type="button" class="btn btn-primary" id="btnNext">Next</button>
+          <button type="button" class="btn btn-primary btn-generate" id="btnGenerate">
+            <span class="btn-text">Generate My Portfolio</span>
+            <span class="btn-loading" aria-hidden="true">AI is generating your portfolio...</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="js/app.js"></script>
+  <script src="js/ai.js"></script>
+  <script src="js/portfolioGenerator.js"></script>
+  <script src="js/builder.js"></script>
+</body>
+</html>

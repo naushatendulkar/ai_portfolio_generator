@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login or Sign up — AI Portfolio Generator</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-dot" id="cursorDot"></div>
+
+  <header class="navbar">
+    <a href="index.html" class="logo">
+      <span class="logo-icon">◇</span>
+      <span class="logo-text">Portfolio AI</span>
+    </a>
+    <nav class="nav-links">
+      <a href="index.html">Back to Home</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <div class="mobile-nav" id="mobileNav" aria-hidden="true">
+      <a href="index.html">Back to Home</a>
+    </div>
+  </header>
+
+  <main class="page-auth">
+    <div class="page-auth-bg">
+      <div class="gradient-orb orb-1"></div>
+      <div class="gradient-orb orb-2"></div>
+      <div class="gradient-orb orb-3"></div>
+      <div class="grid-overlay"></div>
+      <div class="float-shape shape-1"></div>
+      <div class="float-shape shape-2"></div>
+      <div class="float-shape shape-3"></div>
+    </div>
+    <div class="container page-auth-inner">
+      <div class="auth-card glass-card">
+        <div class="auth-tabs" role="tablist">
+          <button type="button" class="auth-tab active" role="tab" aria-selected="true" data-tab="login">Login</button>
+          <button type="button" class="auth-tab" role="tab" aria-selected="false" data-tab="signup">Sign up</button>
+          <span class="auth-tab-indicator"></span>
+        </div>
+        <div class="auth-panels">
+          <div class="auth-panel active" id="panel-login" role="tabpanel">
+            <h2 class="auth-panel-title">Welcome back</h2>
+            <p class="auth-panel-subtitle">Sign in to continue</p>
+            <form id="loginForm" class="auth-form">
+              <label class="input-label" for="auth-login-email">Email</label>
+              <input type="email" id="auth-login-email" name="email" class="input-field" placeholder="you@example.com" required autocomplete="email" />
+              <label class="input-label" for="auth-login-password">Password</label>
+              <input type="password" id="auth-login-password" name="password" class="input-field" placeholder="••••••••" required autocomplete="current-password" />
+              <button type="submit" class="btn btn-primary btn-lg btn-block btn-loadable">
+                <span class="btn-text">Login</span>
+                <span class="btn-loading" aria-hidden="true">Logging in…</span>
+              </button>
+            </form>
+          </div>
+          <div class="auth-panel" id="panel-signup" role="tabpanel" hidden>
+            <h2 class="auth-panel-title">Create account</h2>
+            <p class="auth-panel-subtitle">Get started in minutes</p>
+            <form id="signupForm" class="auth-form">
+              <label class="input-label" for="auth-signup-name">Name</label>
+              <input type="text" id="auth-signup-name" name="name" class="input-field" placeholder="Your name" required autocomplete="name" />
+              <label class="input-label" for="auth-signup-email">Email</label>
+              <input type="email" id="auth-signup-email" name="email" class="input-field" placeholder="you@example.com" required autocomplete="email" />
+              <label class="input-label" for="auth-signup-password">Password</label>
+              <input type="password" id="auth-signup-password" name="password" class="input-field" placeholder="At least 6 characters" required autocomplete="new-password" minlength="6" />
+              <button type="submit" class="btn btn-primary btn-lg btn-block btn-loadable">
+                <span class="btn-text">Create Account</span>
+                <span class="btn-loading" aria-hidden="true">Creating…</span>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="js/app.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/login.js"></script>
+  <script src="js/auth-tabs.js"></script>
+</body>
+</html>
